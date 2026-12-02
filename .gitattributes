@@ -1,0 +1,11 @@
+# 统一换行，避免 Windows/Linux 来回改行导致整文件 diff
+* text=auto eol=lf
+
+# Unity 二进制/大文件按原样处理
+*.png binary
+*.jpg binary
+*.psd binary
+*.unity binary
+*.prefab binary
+*.asset binary
+*.mat binary

@@ -1,0 +1,26 @@
+{
+  "name": "com.tan.figma2ugui",
+  "displayName": "Tan Figma2UGUI",
+  "version": "0.2.0",
+  "unity": "2022.3",
+  "description": "把 Figma 节点树直接拼成 UGUI 场景：拉 spec + 切图、按模块装配画布、烘焙按钮、循环滑动列表。",
+  "keywords": [
+    "figma",
+    "ugui",
+    "ui",
+    "automation"
+  ],
+  "author": {
+    "name": "Tan"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "samples": [
+    {
+      "displayName": "QuickStart",
+      "description": "配置模板 + 5 步上手说明（不含美术资源，资源用 figma-fetch 现拉）。",
+      "path": "Samples~/QuickStart"
+    }
+  ]
+}

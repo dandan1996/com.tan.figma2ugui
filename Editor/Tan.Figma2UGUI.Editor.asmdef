@@ -1,0 +1,20 @@
+{
+  "name": "Tan.Figma2UGUI.Editor",
+  "rootNamespace": "FigmaScene",
+  "references": [
+    "Tan.Figma2UGUI.Runtime",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,230 @@
+{
+  "specs": {
+    "lobby": "Assets/UI/FigmaGen/Lobby/Lobby.spec.json",
+    "checklist": "Assets/UI/FigmaGen/LeftChecklist/LeftChecklist.spec.json",
+    "confirm": "Assets/UI/FigmaGen/ConfirmDialog/ConfirmDialog.spec.json",
+    "rightEmpty": "Assets/UI/FigmaGen/RightEmpty/RightEmpty.spec.json",
+    "rightPurchase": "Assets/UI/FigmaGen/RightPurchase/RightPurchase.spec.json",
+    "download": "Assets/UI/FigmaGen/ChecklistDownload/ChecklistDownload.spec.json",
+    "insets": "Assets/UI/FigmaGen/Lobby/Lobby.insets.json"
+  },
+  "scene": {
+    "path": "Assets/Scenes/SampleScene.unity",
+    "canvasName": "LobbyCanvas",
+    "width": 1920.0,
+    "height": 1077.0,
+    "canvasZ": 433.0,
+    "fov": 60.0
+  },
+  "fonts": {
+    "main": "Assets/TextMesh Pro/Fonts/思源黑体CN-REGULAR SDF.asset",
+    "fallback": "Assets/TextMesh Pro/Fonts/NotoSansHans-Regular SDF.asset"
+  },
+  "assets": {
+    "iconOk": "Assets/UI/FigmaGen/Buttons/icon_result_ok@2x.png",
+    "iconNg": "Assets/UI/FigmaGen/Buttons/icon_result_ng@2x.png",
+    "priceGrayArt": "Assets/UI/FigmaGen/Buttons/btn_goumai_hui@2x.png",
+    "priceGrayBean": "Assets/UI/FigmaGen/Buttons/bean_hui@2x.png",
+    "handArtDir": "Assets/UI/FigmaGen/ChecklistHand/Art/",
+    "handArt": [
+      "bubble_bg@2x.png",
+      "bubble_tail@2x.png",
+      "hand_line@2x.png"
+    ]
+  },
+  "baked": {
+    "buttons": {
+      "126:12419": "Assets/UI/FigmaGen/Buttons/btn_xiufu@2x.png",
+      "126:12427": "Assets/UI/FigmaGen/Buttons/btn_shezhi@2x.png",
+      "126:13416": "Assets/UI/FigmaGen/Buttons/btn_queding@2x.png",
+      "126:13423": "Assets/UI/FigmaGen/Buttons/btn_quxiao@2x.png",
+      "71:28": "Assets/UI/FigmaGen/Buttons/btn_likai@2x.png",
+      "126:17835": "Assets/UI/FigmaGen/Buttons/btn_queding@2x.png",
+      "126:17842": "Assets/UI/FigmaGen/Buttons/btn_quxiao@2x.png"
+    },
+    "buttonStates": {
+      "69:3656": [
+        "Assets/UI/FigmaGen/Buttons/btn_jinruhui_able@2x.png",
+        "Assets/UI/FigmaGen/Buttons/btn_jinruhui@2x.png"
+      ]
+    },
+    "iconAreas": {
+      "121:6693": "Assets/UI/FigmaGen/TicketIcons/icon_121_6693@2x.png",
+      "121:6710": "Assets/UI/FigmaGen/TicketIcons/icon_121_6710@2x.png",
+      "121:6727": "Assets/UI/FigmaGen/TicketIcons/icon_121_6727@2x.png",
+      "116:6292": "Assets/UI/FigmaGen/TicketIcons/icon_116_6292@2x.png",
+      "116:6333": "Assets/UI/FigmaGen/TicketIcons/icon_116_6333@2x.png",
+      "116:6359": "Assets/UI/FigmaGen/TicketIcons/icon_116_6359@2x.png"
+    },
+    "badges": {
+      "126:12409": "Assets/UI/FigmaGen/Buttons/badge_1@2x.png",
+      "126:12398": "Assets/UI/FigmaGen/Buttons/badge_2@2x.png",
+      "126:12387": "Assets/UI/FigmaGen/Buttons/badge_3@2x.png"
+    },
+    "sprites": {
+      "69:3653": "Assets/UI/FigmaGen/Buttons/label_star@2x.png"
+    },
+    "resultIcons": {
+      "126:12412": true,
+      "126:12401": true,
+      "126:12390": false,
+      "126:11504": true,
+      "126:11493": true,
+      "126:11482": false
+    }
+  },
+  "groups": {
+    "modules": [
+      {
+        "name": "LeftPanel",
+        "ids": [
+          "121:6816",
+          "69:3435",
+          "121:6778",
+          "121:6820"
+        ]
+      },
+      {
+        "name": "CenterPanel",
+        "ids": [
+          "116:6090",
+          "69:3937",
+          "69:3656",
+          "71:28",
+          "75:705",
+          "69:3441",
+          "69:3448",
+          "69:3456",
+          "69:3463",
+          "69:3471",
+          "69:3478",
+          "69:3486",
+          "69:3493",
+          "69:3916",
+          "116:1291",
+          "146:198"
+        ]
+      },
+      {
+        "name": "RightPanel",
+        "ids": [
+          "69:4851",
+          "69:4869",
+          "69:4870",
+          "69:4613",
+          "69:4686"
+        ]
+      },
+      {
+        "name": "GameList",
+        "ids": [
+          "69:3617",
+          "69:3618",
+          "69:3619",
+          "69:3624",
+          "69:3629",
+          "69:3633",
+          "69:3637",
+          "69:3641",
+          "69:3645",
+          "69:3651"
+        ]
+      }
+    ],
+    "checklist": [
+      "126:12406",
+      "126:12395",
+      "126:12384",
+      "126:12417",
+      "126:12418",
+      "126:12427",
+      "126:12434"
+    ],
+    "progress": [
+      "126:15154"
+    ],
+    "confirm": [
+      "126:13322",
+      "126:13416",
+      "126:13423",
+      "126:13430"
+    ],
+    "rightEmpty": [
+      "126:18331"
+    ],
+    "rightPurchase": [
+      "126:17821",
+      "126:17822",
+      "126:17849"
+    ]
+  },
+  "lists": {
+    "takenOver": [
+      "116:6286",
+      "69:4617",
+      "121:6754",
+      "121:6756"
+    ],
+    "products": [
+      {
+        "name": "NormalList",
+        "card": "116:6290",
+        "price": "69:4730",
+        "priceBg": "69:4731",
+        "priceText": "69:4733",
+        "bean": "69:4734",
+        "initialCount": 3,
+        "roles": {
+          "title": "69:4701",
+          "ribbon": "69:4703",
+          "ribbonText": "69:4704",
+          "tagText": "69:4707",
+          "price": "69:4733"
+        }
+      },
+      {
+        "name": "VipList",
+        "card": "121:6685",
+        "price": "121:6757",
+        "priceBg": "121:6758",
+        "priceText": "121:6760",
+        "bean": "121:6761",
+        "initialCount": 3,
+        "roles": {
+          "title": "121:6692",
+          "ribbon": "121:6699",
+          "ribbonText": "121:6700",
+          "tagText": "121:6691",
+          "price": "121:6760"
+        }
+      }
+    ],
+    "gameList": {
+      "template": "69:3619",
+      "icon": "69:3623",
+      "frame": "69:3621",
+      "frameYellow": "69:3621",
+      "labelBar": "69:3624",
+      "nameRow": "69:3651",
+      "nameText": "69:3652",
+      "starGroup": "69:3653",
+      "badge": "69:3645",
+      "arrowLeft": "69:3617",
+      "arrowRight": "69:3618",
+      "visibleSlots": 5,
+      "cardWidth": 243.1,
+      "cardHeight": 158.3,
+      "xStep": 238.0,
+      "depthCenter": 200.0,
+      "depthEdge": 0.0,
+      "demoNames": [
+        "萌鱼抓抓乐",
+        "萌犬指挥家",
+        "今天的冒险家",
+        "伊莫",
+        "寻鲸季"
+      ],
+      "demoUpdateIndex": 3
+    }
+  }
+}

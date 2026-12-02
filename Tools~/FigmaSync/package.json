@@ -1,0 +1,13 @@
+{
+  "name": "figma-sync",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Figma REST -> UISpec JSON + PNG slices for the Unity UGUI generator (A 方案)",
+  "bin": {
+    "figma-sync": "./figma-fetch.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
